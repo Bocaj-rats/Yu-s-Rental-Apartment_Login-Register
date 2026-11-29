@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1060" viewBox="0 0 1440 1060">
+<title>Components and styles</title>
+<rect x="0" y="0" width="1440" height="1060" fill="#f3f4f1" id="Background"/>
+<text x="90" y="96" font-family="Big Shoulders Display" font-size="56" font-weight="700" fill="#15292d" letter-spacing="0.5">Components and styles</text>
+<text x="90" y="126" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="400" fill="#4f6569">Yu's Apartments tenant portal. Fonts: Big Shoulders Display, Atkinson Hyperlegible Next.</text>
+<text x="90" y="186" font-family="Big Shoulders Display" font-size="28" font-weight="700" fill="#15292d">Colors</text>
+<g id="Color / Teal"><rect x="90" y="204" width="144" height="84" fill="#1f6f78" rx="3" />
+<text x="90" y="312" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="700" fill="#15292d">Teal</text>
+<text x="90" y="331" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#4f6569">#1F6F78</text></g>
+<g id="Color / Teal deep"><rect x="254" y="204" width="144" height="84" fill="#164f56" rx="3" />
+<text x="254" y="312" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="700" fill="#15292d">Teal deep</text>
+<text x="254" y="331" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#4f6569">#164F56</text></g>
+<g id="Color / Gate yellow"><rect x="418" y="204" width="144" height="84" fill="#f2c230" rx="3" />
+<text x="418" y="312" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="700" fill="#15292d">Gate yellow</text>
+<text x="418" y="331" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#4f6569">#F2C230</text></g>
+<g id="Color / Plaster"><rect x="582" y="204" width="144" height="84" fill="#f3f4f1" stroke="#7f908d" stroke-width="1" rx="3" />
+<text x="582" y="312" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="700" fill="#15292d">Plaster</text>
+<text x="582" y="331" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#4f6569">#F3F4F1</text></g>
+<g id="Color / Ink"><rect x="746" y="204" width="144" height="84" fill="#15292d" rx="3" />
+<text x="746" y="312" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="700" fill="#15292d">Ink</text>
+<text x="746" y="331" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#4f6569">#15292D</text></g>
+<g id="Color / Muted"><rect x="910" y="204" width="144" height="84" fill="#4f6569" rx="3" />
+<text x="910" y="312" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="700" fill="#15292d">Muted</text>
+<text x="910" y="331" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#4f6569">#4F6569</text></g>
+<g id="Color / Line"><rect x="1074" y="204" width="144" height="84" fill="#cfd6d3" stroke="#7f908d" stroke-width="1" rx="3" />
+<text x="1074" y="312" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="700" fill="#15292d">Line</text>
+<text x="1074" y="331" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#4f6569">#CFD6D3</text></g>
+<g id="Color / Error red"><rect x="1238" y="204" width="144" height="84" fill="#a62d23" rx="3" />
+<text x="1238" y="312" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="700" fill="#15292d">Error red</text>
+<text x="1238" y="331" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#4f6569">#A62D23</text></g>
+<text x="90" y="384" font-family="Big Shoulders Display" font-size="28" font-weight="700" fill="#15292d">Type</text>
+<g id="Type / Display"><text x="90" y="462" font-family="Big Shoulders Display" font-size="76" font-weight="700" fill="#15292d" letter-spacing="0.76">Sign in</text>
+<text x="90" y="490" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#4f6569">Big Shoulders Display Bold 76 / 79, headings</text></g>
+<g id="Type / Section"><text x="420" y="462" font-family="Big Shoulders Display" font-size="33.6" font-weight="700" fill="#15292d" letter-spacing="0.3">Recent activity</text>
+<text x="420" y="490" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#4f6569">Big Shoulders Display Bold 33.6, section titles</text></g>
+<g id="Type / Body"><text x="780" y="434" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="400" fill="#3b5054">Use the email and password you registered with.</text>
+<text x="780" y="462" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="700" fill="#15292d">Field label and bold value</text>
+<text x="780" y="490" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#4f6569">Atkinson Hyperlegible Next 17 / 26, small text 15</text></g>
+<text x="90" y="556" font-family="Big Shoulders Display" font-size="28" font-weight="700" fill="#15292d">Brand</text>
+<g id="Brand"><g id="Door plate" transform="translate(90,576)">
+<rect x="1" y="1" width="42" height="42" rx="5" fill="#f2c230" stroke="#15292d" stroke-width="2"/>
+<circle cx="7" cy="7" r="1.7" fill="#15292d" opacity=".55"/><circle cx="37" cy="7" r="1.7" fill="#15292d" opacity=".55"/>
+<circle cx="7" cy="37" r="1.7" fill="#15292d" opacity=".55"/><circle cx="37" cy="37" r="1.7" fill="#15292d" opacity=".55"/>
+<path d="M12 11h7.2l2.8 8.4 2.8-8.4H32l-6.5 14.6V34h-7v-8.4z" fill="#15292d"/></g>
+<text x="146" y="599" font-family="Big Shoulders Display" font-size="25.6" font-weight="700" fill="#15292d" letter-spacing="0.5">Yu's Apartments</text>
+<text x="146" y="616" font-family="Atkinson Hyperlegible Next" font-size="14" font-weight="400" fill="#4f6569">Tenant portal</text></g>
+<text x="420" y="556" font-family="Big Shoulders Display" font-size="28" font-weight="700" fill="#15292d">Buttons</text>
+<g id="Button / Primary"><rect x="420" y="576" width="150" height="52" fill="#f2c230" stroke="#15292d" stroke-width="1.5" rx="3" />
+<text x="495.0" y="608.0" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="700" fill="#15292d" text-anchor="middle">Sign in</text></g>
+<g id="Button / Outline"><rect x="590" y="576" width="150" height="52" fill="none" stroke="#15292d" stroke-width="1.5" rx="3" />
+<text x="665.0" y="608.0" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="700" fill="#15292d" text-anchor="middle">Sign out</text></g>
+<rect x="420" y="646" width="320" height="60" fill="#1f6f78" />
+<g id="Button / On teal"><rect x="440" y="650" width="150" height="52" fill="none" stroke="#ffffff" stroke-width="1.5" rx="3" />
+<text x="515.0" y="682.0" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Edit profile</text></g>
+<text x="780" y="556" font-family="Big Shoulders Display" font-size="28" font-weight="700" fill="#15292d">Fields</text>
+<g id="Field / Default"><text x="780" y="589" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="700" fill="#15292d">Default</text>
+<rect x="780" y="604" width="280" height="54" fill="#ffffff" stroke="#7f908d" stroke-width="1.5" rx="3" />
+<text x="795" y="637" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="400" fill="#15292d">maria@example.com</text></g>
+<g id="Field / Focus"><text x="1080" y="589" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="700" fill="#15292d">Focus</text>
+<rect x="1078" y="602" width="284" height="58" fill="none" stroke="#f2c230" stroke-width="4" rx="3" />
+<rect x="1080" y="604" width="280" height="54" fill="#ffffff" stroke="#15292d" stroke-width="1.5" rx="3" />
+<text x="1095" y="637" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="400" fill="#15292d">maria@</text></g>
+<g id="Field / Error"><text x="780" y="699" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="700" fill="#15292d">Error</text>
+<rect x="780" y="714" width="280" height="54" fill="#ffffff" stroke="#a62d23" stroke-width="2" rx="3" />
+<text x="795" y="747" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="400" fill="#15292d">maria@</text>
+<circle cx="789" cy="785" r="9" fill="#a62d23"/>
+<text x="789" y="789" font-family="Atkinson Hyperlegible Next" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">!</text>
+<text x="806" y="790" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="700" fill="#a62d23">Enter a valid email.</text></g>
+<g id="Field / Password"><text x="1080" y="699" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="700" fill="#15292d">Password</text>
+<rect x="1080" y="714" width="280" height="54" fill="#ffffff" stroke="#7f908d" stroke-width="1.5" rx="3" />
+<text x="1095" y="747" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="400" fill="#15292d">••••••••</text>
+<g id="Show toggle"><text x="1343" y="747" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="700" fill="#164f56" text-anchor="end">Show</text>
+<rect x="1312" y="751" width="31" height="1.5" fill="#164f56"/></g></g>
+<text x="90" y="756" font-family="Big Shoulders Display" font-size="28" font-weight="700" fill="#15292d">Feedback</text>
+<g id="Notice / error"><rect x="90" y="780" width="560" height="52" fill="#fbeceb" />
+<rect x="90" y="780" width="5" height="52" fill="#a62d23" />
+<text x="111" y="812" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="400" fill="#15292d">Incorrect email or password.</text></g>
+<g id="Notice / success"><rect x="90" y="846" width="560" height="52" fill="#e1eeed" />
+<rect x="90" y="846" width="5" height="52" fill="#1f6f78" />
+<text x="111" y="878" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="400" fill="#15292d">Account created. You can now sign in.</text></g>
+<g id="Password rules"><circle cx="98.5" cy="929" r="8.5" fill="#1f6f78" stroke="#1f6f78" stroke-width="1.5"/>
+<path d="M94.5 929.2l2.8 2.8 5.2-5.6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text x="115.5" y="934" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#15292d">8 or more characters</text>
+<circle cx="314.5" cy="929" r="8.5" fill="#1f6f78" stroke="#1f6f78" stroke-width="1.5"/>
+<path d="M310.5 929.2l2.8 2.8 5.2-5.6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text x="331.5" y="934" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#15292d">An uppercase letter</text>
+<circle cx="98.5" cy="958" r="8" fill="none" stroke="#7f908d" stroke-width="1.5"/>
+<text x="115.5" y="963" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#4f6569">A lowercase letter</text>
+<circle cx="314.5" cy="958" r="8" fill="none" stroke="#7f908d" stroke-width="1.5"/>
+<text x="331.5" y="963" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#4f6569">A number</text></g>
+<text x="780" y="846" font-family="Big Shoulders Display" font-size="28" font-weight="700" fill="#15292d">Status and log</text>
+<circle cx="785" cy="874" r="5" fill="#1f6f78"/>
+<text x="799" y="880" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="700" fill="#15292d">Active</text>
+<rect x="780" y="902" width="560" height="1" fill="#cfd6d3" />
+<text x="780" y="934" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="700" fill="#15292d">Nov 29, 2026</text>
+<text x="780" y="955" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#4f6569">12:37 PM</text>
+<text x="920" y="935" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="700" fill="#15292d">Signed in</text>
+<rect x="780" y="976" width="560" height="1" fill="#cfd6d3" />
+</svg>

@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1200" viewBox="0 0 1440 1200">
+<title>Create account</title>
+<rect x="0" y="0" width="1440" height="1200" fill="#f3f4f1" id="Background"/>
+<g id="Art panel"><rect x="0" y="0" width="590" height="1200" fill="#cfe1e0" />
+<clipPath id="facade-clip-4"><rect width="590" height="1200"/></clipPath><g id="Building illustration" clip-path="url(#facade-clip-4)"><g transform="translate(-5.00,300.00) scale(1.0000)">
+    <rect fill="#cfe1e0" width="600" height="900"/>
+    <g fill="#e8f1f0">
+        <rect x="104" y="44" width="112" height="16" rx="8"/>
+        <rect x="134" y="31" width="64" height="16" rx="8"/>
+        <rect x="396" y="62" width="128" height="16" rx="8"/>
+        <rect x="430" y="49" width="70" height="16" rx="8"/>
+    </g>
+
+    
+    <g>
+        <rect fill="#15292d" x="420" y="148" width="4" height="30" opacity=".55"/>
+        <rect fill="#15292d" x="462" y="148" width="4" height="30" opacity=".55"/>
+        <rect fill="#dfe6e4" x="412" y="110" width="62" height="42" rx="11"/>
+        <path d="M412 124h62M412 138h62" stroke="#aebbb8" stroke-width="2" fill="none"/>
+        <rect fill="#dfe6e4" x="438" y="104" width="10" height="7" rx="2"/>
+        <path d="M172 178v-52M158 140h28M162 152h20M165 164h14" stroke="#41504f" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    </g>
+
+    
+    <rect fill="#1f6f78" x="100" y="190" width="400" height="610"/>
+    <rect fill="#164f56" x="484" y="190" width="16" height="610"/>
+    <rect fill="#f6f6f2" x="94" y="176" width="412" height="16"/>
+    <rect x="100" y="192" width="400" height="8" fill="#15292d" opacity=".14"/>
+
+    
+    <rect fill="#f6f6f2" x="146" y="203" width="308" height="52" rx="2"/>
+    <rect x="151" y="208" width="298" height="42" rx="1" fill="none" stroke="#f2c230" stroke-width="3"/>
+    <text fill="#15292d" font-family="Big Shoulders Display" font-size="38" font-weight="800" letter-spacing="2.4" x="300" y="241" text-anchor="middle">YU'S APARTMENTS</text>
+
+                        <rect fill="#f6f6f2" x="148" y="279" width="84" height="100" rx="2"/>
+            <rect fill="#9cc3c8" x="152" y="283" width="76" height="92"/>
+                            <path fill="none" stroke="#cde3e5" stroke-width="1.7" d="M155 291h70M155 299h70M155 307h70M155 315h70M155 323h70M155 331h70M155 339h70M155 347h70M155 355h70M155 363h70M155 371h70"/>
+                        <rect fill="#f6f6f2" x="189" y="283" width="2" height="92"/>
+
+            
+            <rect fill="#f6f6f2" x="146" y="375" width="88" height="3"/>
+            <path fill="none" stroke="#f6f6f2" stroke-width="2" d="M149 378v35M157 378v35M165 378v35M173 378v35M181 378v35M189 378v35M197 378v35M205 378v35M213 378v35M221 378v35M229 378v35"/>
+
+            
+            <rect fill="#f2c230" x="238" y="317" width="18" height="12" rx="1.5"/>
+            <text fill="#15292d" font-family="Atkinson Hyperlegible Next" font-size="9" font-weight="700" x="247" y="326" text-anchor="middle">401</text>
+                    <rect fill="#f6f6f2" x="258" y="279" width="84" height="100" rx="2"/>
+            <rect fill="#9cc3c8" x="262" y="283" width="76" height="92"/>
+                            <rect x="262" y="283" width="46" height="92" fill="#d4685d"/>
+                <path d="M270 283v92M279 283v92M288 283v92M297 283v92M306 283v92" stroke="#15292d" stroke-opacity=".13" stroke-width="2" fill="none"/>
+                        <rect fill="#f6f6f2" x="299" y="283" width="2" height="92"/>
+
+            
+            <rect fill="#f6f6f2" x="256" y="375" width="88" height="3"/>
+            <path fill="none" stroke="#f6f6f2" stroke-width="2" d="M259 378v35M267 378v35M275 378v35M283 378v35M291 378v35M299 378v35M307 378v35M315 378v35M323 378v35M331 378v35M339 378v35"/>
+
+            
+            <rect fill="#f2c230" x="348" y="317" width="18" height="12" rx="1.5"/>
+            <text fill="#15292d" font-family="Atkinson Hyperlegible Next" font-size="9" font-weight="700" x="357" y="326" text-anchor="middle">402</text>
+                    <rect fill="#f6f6f2" x="368" y="279" width="84" height="100" rx="2"/>
+            <rect fill="#9cc3c8" x="372" y="283" width="76" height="92"/>
+                            <path fill="none" stroke="#f6f6f2" stroke-width="2.4" d="M385 283v92M397 283v92M409 283v92M421 283v92M433 283v92M445 283v92"/>
+                        <rect fill="#f6f6f2" x="409" y="283" width="2" height="92"/>
+
+            
+            <rect fill="#f6f6f2" x="366" y="375" width="88" height="3"/>
+            <path fill="none" stroke="#f6f6f2" stroke-width="2" d="M369 378v35M377 378v35M385 378v35M393 378v35M401 378v35M409 378v35M417 378v35M425 378v35M433 378v35M441 378v35M449 378v35"/>
+
+            
+            <rect fill="#f2c230" x="458" y="317" width="18" height="12" rx="1.5"/>
+            <text fill="#15292d" font-family="Atkinson Hyperlegible Next" font-size="9" font-weight="700" x="467" y="326" text-anchor="middle">403</text>
+                <rect fill="#f6f6f2" x="94" y="413" width="412" height="8"/>
+                        <rect fill="#f6f6f2" x="148" y="419" width="84" height="100" rx="2"/>
+            <rect fill="#9cc3c8" x="152" y="423" width="76" height="92"/>
+                            <path fill="none" stroke="#cde3e5" stroke-width="1.7" d="M155 431h70M155 439h70M155 447h70M155 455h70M155 463h70M155 471h70M155 479h70M155 487h70M155 495h70M155 503h70M155 511h70"/>
+                        <rect fill="#f6f6f2" x="189" y="423" width="2" height="92"/>
+
+            
+            <rect fill="#f6f6f2" x="146" y="515" width="88" height="3"/>
+            <path fill="none" stroke="#f6f6f2" stroke-width="2" d="M149 518v35M157 518v35M165 518v35M173 518v35M181 518v35M189 518v35M197 518v35M205 518v35M213 518v35M221 518v35M229 518v35"/>
+
+            
+            <rect fill="#f2c230" x="238" y="457" width="18" height="12" rx="1.5"/>
+            <text fill="#15292d" font-family="Atkinson Hyperlegible Next" font-size="9" font-weight="700" x="247" y="466" text-anchor="middle">301</text>
+                    <rect fill="#f6f6f2" x="258" y="419" width="84" height="100" rx="2"/>
+            <rect fill="#9cc3c8" x="262" y="423" width="76" height="92"/>
+                            <rect x="262" y="423" width="46" height="92" fill="#f2c230"/>
+                <path d="M270 423v92M279 423v92M288 423v92M297 423v92M306 423v92" stroke="#15292d" stroke-opacity=".13" stroke-width="2" fill="none"/>
+                        <rect fill="#f6f6f2" x="299" y="423" width="2" height="92"/>
+
+            
+            <rect fill="#f6f6f2" x="256" y="515" width="88" height="3"/>
+            <path fill="none" stroke="#f6f6f2" stroke-width="2" d="M259 518v35M267 518v35M275 518v35M283 518v35M291 518v35M299 518v35M307 518v35M315 518v35M323 518v35M331 518v35M339 518v35"/>
+
+            
+            <rect fill="#f2c230" x="348" y="457" width="18" height="12" rx="1.5"/>
+            <text fill="#15292d" font-family="Atkinson Hyperlegible Next" font-size="9" font-weight="700" x="357" y="466" text-anchor="middle">302</text>
+                    <rect fill="#f6f6f2" x="368" y="419" width="84" height="100" rx="2"/>
+            <rect fill="#9cc3c8" x="372" y="423" width="76" height="92"/>
+                            <path fill="none" stroke="#cde3e5" stroke-width="1.7" d="M375 431h70M375 439h70M375 447h70M375 455h70M375 463h70M375 471h70M375 479h70M375 487h70M375 495h70M375 503h70M375 511h70"/>
+                        <rect fill="#f6f6f2" x="409" y="423" width="2" height="92"/>
+
+            
+            <rect fill="#f6f6f2" x="366" y="515" width="88" height="3"/>
+            <path fill="none" stroke="#f6f6f2" stroke-width="2" d="M369 518v35M377 518v35M385 518v35M393 518v35M401 518v35M409 518v35M417 518v35M425 518v35M433 518v35M441 518v35M449 518v35"/>
+
+            
+            <rect fill="#f2c230" x="458" y="457" width="18" height="12" rx="1.5"/>
+            <text fill="#15292d" font-family="Atkinson Hyperlegible Next" font-size="9" font-weight="700" x="467" y="466" text-anchor="middle">303</text>
+                <rect fill="#f6f6f2" x="94" y="553" width="412" height="8"/>
+                        <rect fill="#f6f6f2" x="148" y="559" width="84" height="100" rx="2"/>
+            <rect fill="#9cc3c8" x="152" y="563" width="76" height="92"/>
+                            <rect x="152" y="563" width="46" height="92" fill="#f2c230"/>
+                <path d="M160 563v92M169 563v92M178 563v92M187 563v92M196 563v92" stroke="#15292d" stroke-opacity=".13" stroke-width="2" fill="none"/>
+                        <rect fill="#f6f6f2" x="189" y="563" width="2" height="92"/>
+
+            
+            <rect fill="#f6f6f2" x="146" y="655" width="88" height="3"/>
+            <path fill="none" stroke="#f6f6f2" stroke-width="2" d="M149 658v35M157 658v35M165 658v35M173 658v35M181 658v35M189 658v35M197 658v35M205 658v35M213 658v35M221 658v35M229 658v35"/>
+
+            
+            <rect fill="#f2c230" x="238" y="597" width="18" height="12" rx="1.5"/>
+            <text fill="#15292d" font-family="Atkinson Hyperlegible Next" font-size="9" font-weight="700" x="247" y="606" text-anchor="middle">201</text>
+                    <rect fill="#f6f6f2" x="258" y="559" width="84" height="100" rx="2"/>
+            <rect fill="#9cc3c8" x="262" y="563" width="76" height="92"/>
+                            <path fill="none" stroke="#f6f6f2" stroke-width="2.4" d="M275 563v92M287 563v92M299 563v92M311 563v92M323 563v92M335 563v92"/>
+                        <rect fill="#f6f6f2" x="299" y="563" width="2" height="92"/>
+
+            
+            <rect fill="#f6f6f2" x="256" y="655" width="88" height="3"/>
+            <path fill="none" stroke="#f6f6f2" stroke-width="2" d="M259 658v35M267 658v35M275 658v35M283 658v35M291 658v35M299 658v35M307 658v35M315 658v35M323 658v35M331 658v35M339 658v35"/>
+
+            
+            <rect fill="#f2c230" x="348" y="597" width="18" height="12" rx="1.5"/>
+            <text fill="#15292d" font-family="Atkinson Hyperlegible Next" font-size="9" font-weight="700" x="357" y="606" text-anchor="middle">202</text>
+                    <rect fill="#f6f6f2" x="368" y="559" width="84" height="100" rx="2"/>
+            <rect fill="#9cc3c8" x="372" y="563" width="76" height="92"/>
+                            <rect x="372" y="563" width="46" height="92" fill="#f2c230"/>
+                <path d="M380 563v92M389 563v92M398 563v92M407 563v92M416 563v92" stroke="#15292d" stroke-opacity=".13" stroke-width="2" fill="none"/>
+                        <rect fill="#f6f6f2" x="409" y="563" width="2" height="92"/>
+
+            
+            <rect fill="#f6f6f2" x="366" y="655" width="88" height="3"/>
+            <path fill="none" stroke="#f6f6f2" stroke-width="2" d="M369 658v35M377 658v35M385 658v35M393 658v35M401 658v35M409 658v35M417 658v35M425 658v35M433 658v35M441 658v35M449 658v35"/>
+
+            
+            <rect fill="#f2c230" x="458" y="597" width="18" height="12" rx="1.5"/>
+            <text fill="#15292d" font-family="Atkinson Hyperlegible Next" font-size="9" font-weight="700" x="467" y="606" text-anchor="middle">203</text>
+                <rect fill="#f6f6f2" x="94" y="693" width="412" height="8"/>
+    
+    
+    <path d="M366 429q46 12 92 0" stroke="#15292d" stroke-width="1.4" fill="none"/>
+    <rect x="378" y="436" width="16" height="30" fill="#f2c230"/>
+    <rect x="406" y="438" width="22" height="22" fill="#f3f4f1"/>
+    <rect x="438" y="436" width="14" height="32" fill="#d4685d"/>
+
+    
+    <rect fill="#f6f6f2" x="126" y="714" width="72" height="62" rx="2"/>
+    <rect fill="#9cc3c8" x="130" y="718" width="64" height="54"/>
+    <path fill="none" stroke="#cde3e5" stroke-width="1.7" d="M133 726h58M133 734h58M133 742h58M133 750h58M133 758h58M133 766h58"/>
+
+    <rect fill="#f6f6f2" x="236" y="708" width="128" height="86" rx="2"/>
+    <rect fill="#10262b" x="240" y="712" width="120" height="78"/>
+    <path d="M252 790l24-22h12l-24 22M284 790l24-22h12l-24 22" fill="none" stroke="#2c4a50" stroke-width="2"/>
+    <circle cx="300" cy="728" r="16" fill="#f2c230" opacity=".18"/>
+    <circle cx="300" cy="728" r="4" fill="#f2c230"/>
+    <rect fill="#f2c230" x="240" y="712" width="120" height="46"/>
+    <path d="M246 712v46M254 712v46M262 712v46M270 712v46M278 712v46M286 712v46M294 712v46M302 712v46M310 712v46M318 712v46M326 712v46M334 712v46M342 712v46M350 712v46M358 712v46" stroke="#b78a0c" stroke-width="1.2" fill="none"/>
+    <rect x="240" y="758" width="120" height="8" fill="#d9a915"/>
+    <rect x="292" y="766" width="16" height="5" rx="1" fill="#15292d" opacity=".6"/>
+
+    <rect fill="#f6f6f2" x="386" y="722" width="68" height="60" rx="2"/>
+            <rect fill="#d7dedc" x="390" y="726" width="19" height="16"/>
+        <rect fill="#15292d" x="395" y="731" width="9" height="2" opacity=".55"/>
+            <rect fill="#d7dedc" x="411" y="726" width="19" height="16"/>
+        <rect fill="#15292d" x="416" y="731" width="9" height="2" opacity=".55"/>
+            <rect fill="#d7dedc" x="432" y="726" width="19" height="16"/>
+        <rect fill="#15292d" x="437" y="731" width="9" height="2" opacity=".55"/>
+            <rect fill="#d7dedc" x="390" y="744" width="19" height="16"/>
+        <rect fill="#15292d" x="395" y="749" width="9" height="2" opacity=".55"/>
+            <rect fill="#d7dedc" x="411" y="744" width="19" height="16"/>
+        <rect fill="#15292d" x="416" y="749" width="9" height="2" opacity=".55"/>
+            <rect fill="#d7dedc" x="432" y="744" width="19" height="16"/>
+        <rect fill="#15292d" x="437" y="749" width="9" height="2" opacity=".55"/>
+            <rect fill="#d7dedc" x="390" y="762" width="19" height="16"/>
+        <rect fill="#15292d" x="395" y="767" width="9" height="2" opacity=".55"/>
+            <rect fill="#d7dedc" x="411" y="762" width="19" height="16"/>
+        <rect fill="#15292d" x="416" y="767" width="9" height="2" opacity=".55"/>
+            <rect fill="#d7dedc" x="432" y="762" width="19" height="16"/>
+        <rect fill="#15292d" x="437" y="767" width="9" height="2" opacity=".55"/>
+    
+    <rect fill="#164f56" x="100" y="780" width="400" height="10"/>
+
+    
+    <g>
+        <ellipse cx="206" cy="750" rx="6" ry="16" fill="#3f8a5a" transform="rotate(-24 206 762)"/>
+        <ellipse cx="218" cy="748" rx="6" ry="17" fill="#2f7348" transform="rotate(20 218 762)"/>
+        <ellipse cx="212" cy="746" rx="6" ry="18" fill="#4a9b68"/>
+        <rect fill="#15292d" x="202" y="762" width="20" height="26" rx="2" opacity=".85"/>
+    </g>
+
+    
+    <rect fill="#b8c2bf" x="0" y="790" width="600" height="38"/>
+    <rect fill="#c6cecb" x="226" y="790" width="148" height="7"/>
+    <rect x="0" y="828" width="600" height="6" fill="#d3dbd8"/>
+    <rect fill="#6b7a79" x="0" y="834" width="600" height="66"/>
+    <path d="M10 868h46M102 868h46M194 868h46M286 868h46M378 868h46M470 868h46M562 868h46" stroke="#f2c230" stroke-width="4" fill="none" opacity=".9"/>
+
+    
+    <rect fill="#56625f" x="46" y="86" width="9" height="742"/>
+    <rect fill="#56625f" x="22" y="116" width="58" height="6"/>
+    <rect fill="#56625f" x="14" y="152" width="48" height="5" opacity=".0"/>
+    <rect fill="#15292d" x="58" y="138" width="22" height="36" rx="3" opacity=".62"/>
+    <circle cx="27" cy="114" r="3" fill="#dfe6e4"/>
+    <circle cx="51" cy="114" r="3" fill="#dfe6e4"/>
+    <circle cx="75" cy="114" r="3" fill="#dfe6e4"/>
+    <path d="M27 114q-22 26-60 20M51 114q-30 40-90 38M75 114q22 54 25 118M51 114q26 70 49 136" stroke="#2a3534" stroke-width="1.3" fill="none"/>
+</g></g></g>
+<g id="Brand"><g id="Door plate" transform="translate(691,44)">
+<rect x="1" y="1" width="42" height="42" rx="5" fill="#f2c230" stroke="#15292d" stroke-width="2"/>
+<circle cx="7" cy="7" r="1.7" fill="#15292d" opacity=".55"/><circle cx="37" cy="7" r="1.7" fill="#15292d" opacity=".55"/>
+<circle cx="7" cy="37" r="1.7" fill="#15292d" opacity=".55"/><circle cx="37" cy="37" r="1.7" fill="#15292d" opacity=".55"/>
+<path d="M12 11h7.2l2.8 8.4 2.8-8.4H32l-6.5 14.6V34h-7v-8.4z" fill="#15292d"/></g>
+<text x="747" y="67" font-family="Big Shoulders Display" font-size="25.6" font-weight="700" fill="#15292d" letter-spacing="0.5">Yu's Apartments</text>
+<text x="747" y="84" font-family="Atkinson Hyperlegible Next" font-size="14" font-weight="400" fill="#4f6569">Tenant portal</text></g>
+<g id="Form" transform="translate(691,192)"><g transform="translate(0,0)"><g id="Heading"><text x="0" y="66" font-family="Big Shoulders Display" font-size="76" font-weight="700" fill="#15292d" letter-spacing="0.76">Create your</text>
+<text x="0" y="145" font-family="Big Shoulders Display" font-size="76" font-weight="700" fill="#15292d" letter-spacing="0.76">account</text></g></g>
+<g transform="translate(0,174)"><text x="0" y="18" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="400" fill="#3b5054" id="Lede">Use an email address you can check.</text></g>
+<g transform="translate(0,234)"><g id="Field / Full name"><text x="0" y="19" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="700" fill="#15292d">Full name</text>
+<rect x="0" y="34" width="416" height="54" fill="#ffffff" stroke="#7f908d" stroke-width="1.5" rx="3" />
+<text x="15" y="67" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="400" fill="#15292d">Maria Clara Yu</text></g></g>
+<g transform="translate(0,344)"><g id="Field / Email"><text x="0" y="19" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="700" fill="#15292d">Email</text>
+<rect x="0" y="34" width="416" height="54" fill="#ffffff" stroke="#7f908d" stroke-width="1.5" rx="3" />
+<text x="15" y="67" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="400" fill="#15292d">maria@example.com</text></g></g>
+<g transform="translate(0,454)"><g id="Field / Password"><text x="0" y="19" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="700" fill="#15292d">Password</text>
+<rect x="-2" y="32" width="420" height="58" fill="none" stroke="#f2c230" stroke-width="4" rx="3" />
+<rect x="0" y="34" width="416" height="54" fill="#ffffff" stroke="#15292d" stroke-width="1.5" rx="3" />
+<text x="15" y="67" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="400" fill="#15292d">••••••••</text>
+<g id="Show toggle"><text x="399" y="67" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="700" fill="#164f56" text-anchor="end">Show</text>
+<rect x="368" y="71" width="31" height="1.5" fill="#164f56"/></g></g></g>
+<g transform="translate(0,564)"><g id="Password rules"><circle cx="8.5" cy="9" r="8.5" fill="#1f6f78" stroke="#1f6f78" stroke-width="1.5"/>
+<path d="M4.5 9.2l2.8 2.8 5.2-5.6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text x="25.5" y="14" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#15292d">8 or more characters</text>
+<circle cx="224.5" cy="9" r="8.5" fill="#1f6f78" stroke="#1f6f78" stroke-width="1.5"/>
+<path d="M220.5 9.2l2.8 2.8 5.2-5.6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text x="241.5" y="14" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#15292d">An uppercase letter</text>
+<circle cx="8.5" cy="38" r="8.5" fill="#1f6f78" stroke="#1f6f78" stroke-width="1.5"/>
+<path d="M4.5 38.2l2.8 2.8 5.2-5.6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text x="25.5" y="43" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#15292d">A lowercase letter</text>
+<circle cx="224.5" cy="38" r="8.5" fill="#1f6f78" stroke="#1f6f78" stroke-width="1.5"/>
+<path d="M220.5 38.2l2.8 2.8 5.2-5.6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text x="241.5" y="43" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#15292d">A number</text></g></g>
+<g transform="translate(0,622)"></g>
+<g transform="translate(0,642)"><g id="Field / Confirm password"><text x="0" y="19" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="700" fill="#15292d">Confirm password</text>
+<rect x="0" y="34" width="416" height="54" fill="#ffffff" stroke="#7f908d" stroke-width="1.5" rx="3" />
+<text x="15" y="67" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="400" fill="#15292d">•••••••</text>
+<g id="Show toggle"><text x="399" y="67" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="700" fill="#164f56" text-anchor="end">Show</text>
+<rect x="368" y="71" width="31" height="1.5" fill="#164f56"/></g></g></g>
+<g transform="translate(0,752)"><text x="0" y="15" font-family="Atkinson Hyperlegible Next" font-size="15" font-weight="400" fill="#4f6569">Passwords don’t match yet.</text></g>
+<g transform="translate(0,774)"></g>
+<g transform="translate(0,796)"><g id="Button / Primary"><rect x="0" y="0" width="416" height="52" fill="#f2c230" stroke="#15292d" stroke-width="1.5" rx="3" />
+<text x="208.0" y="32.0" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="700" fill="#15292d" text-anchor="middle">Create account</text></g></g>
+<g transform="translate(0,848)"></g>
+<g transform="translate(0,878)"><g id="Switch line"><text x="0" y="19" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="400" fill="#3b5054">Already have an account?</text>
+<text x="195" y="19" font-family="Atkinson Hyperlegible Next" font-size="17" font-weight="700" fill="#164f56" text-decoration="underline">Sign in</text></g></g></g>
+</svg>

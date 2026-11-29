@@ -1,0 +1,29 @@
+YU'S APARTMENTS — QUICK START
+
+1. Extract:
+   Yus_Apartments_Login_Register_System.zip
+
+2. Copy the folder to:
+   C:\xampp\htdocs\Yus_Apartments_Login_Register_System
+
+3. Open XAMPP and start:
+   - Apache
+   - MySQL
+
+4. Open:
+   http://localhost/phpmyadmin
+
+5. Import:
+   database.sql
+
+6. Open this folder in VS Code:
+   C:\xampp\htdocs\Yus_Apartments_Login_Register_System
+
+7. Open the website:
+   http://localhost/Yus_Apartments_Login_Register_System/
+
+IMPORTANT:
+Do not use VS Code "Go Live" for the PHP pages. PHP must run through Apache/XAMPP.
+
+If the project folder name changes, update APP_URL in config.php.
+

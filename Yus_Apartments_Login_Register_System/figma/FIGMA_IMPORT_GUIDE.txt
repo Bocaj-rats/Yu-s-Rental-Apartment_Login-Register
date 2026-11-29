@@ -1,0 +1,43 @@
+YU'S APARTMENTS - FIGMA IMPORT GUIDE
+
+Screens (each 1440 wide):
+  01_Login.svg                   Sign in
+  02_Register.svg                Create account
+  03_Forgot_Password.svg         Reset your password
+  04_Dashboard.svg               Account
+  05_Profile.svg                 Profile and password
+  06_Components_and_Styles.svg   Colors, type, buttons, fields, notices
+  07_Reset_Password.svg          Choose a new password
+
+BEFORE YOU IMPORT
+Install two free Google fonts so text keeps its look:
+  Big Shoulders Display (Bold and ExtraBold)
+  Atkinson Hyperlegible Next (Regular and Bold)
+Both are also in assets/fonts/ in this project. Figma uses fonts installed on
+your computer, so install them there if Figma shows a "missing font" warning.
+
+IMPORT
+1. Open Figma and a design file.
+2. Drag one or more SVG files from this folder onto the canvas.
+3. Each screen arrives as a frame with named layers
+   (Building illustration, Form, Page band, Button / Primary, Field / Email ...).
+4. Text stays editable. Right-click a group and choose Ungroup to edit pieces.
+
+SUGGESTED FIGMA PAGES
+  01 - Authentication   (01, 02, 03, 07)
+  02 - Account          (04, 05)
+  03 - Components       (06)
+
+COLORS
+  Teal         #1F6F78    page band, walls
+  Teal deep    #164F56    band edge, links
+  Gate yellow  #F2C230    primary buttons, focus ring
+  Plaster      #F3F4F1    page background
+  Ink          #15292D    text, borders
+  Muted        #4F6569    secondary text
+  Line         #CFD6D3    dividers
+  Error red    #A62D23    errors
+
+TYPE
+  Headings: Big Shoulders Display Bold, 76 (page title), 33.6 (section)
+  Body:     Atkinson Hyperlegible Next, 17 / 26, small text 15
